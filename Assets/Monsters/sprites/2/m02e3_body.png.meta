@@ -1,0 +1,803 @@
+fileFormatVersion: 2
+guid: 166a2d3697b1c41879a6f6f916c5e0ed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: m02e3_spike1
+  - first:
+      213: 21300002
+    second: m02e3_spike2
+  - first:
+      213: 21300004
+    second: m02e3_spike3
+  - first:
+      213: 21300006
+    second: m02e3_spike4
+  - first:
+      213: 21300008
+    second: m02e3_eye_patch
+  - first:
+      213: 21300010
+    second: m02e3_head
+  - first:
+      213: 21300012
+    second: m02e3_jaw_L
+  - first:
+      213: 21300014
+    second: m02e3_jaw_M
+  - first:
+      213: 21300016
+    second: m02e3_jaw_R
+  - first:
+      213: 21300018
+    second: m02e3_mouth1
+  - first:
+      213: 21300020
+    second: m02e3_hand_up_L
+  - first:
+      213: 21300022
+    second: m02e3_hand_low_L
+  - first:
+      213: 21300024
+    second: m02e3_elbow
+  - first:
+      213: 21300026
+    second: m02e3_finger_2_L
+  - first:
+      213: 21300028
+    second: m02e3_mouth_2
+  - first:
+      213: 21300030
+    second: m02e3_finger_1_L
+  - first:
+      213: 21300032
+    second: m02e3_hand_up_R
+  - first:
+      213: 21300034
+    second: m02e3_hand_low_R
+  - first:
+      213: 21300036
+    second: m02e3_finger_1_R
+  - first:
+      213: 21300038
+    second: m02e3_finger_2_R
+  - first:
+      213: 21300040
+    second: m02e3_glow_1
+  - first:
+      213: 21300042
+    second: m02e3_glow_2
+  - first:
+      213: 21300044
+    second: m02e3_body_22
+  - first:
+      213: 21300046
+    second: m02e3_glow_3
+  - first:
+      213: 21300048
+    second: m02e3_shadow
+  - first:
+      213: 21300050
+    second: m02e3_mouth3
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: -1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 16
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: m02e3_spike1
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 906
+        width: 57
+        height: 83
+      alignment: 9
+      pivot: {x: 0.50000024, y: 0.1255199}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4132523fa07a9f14fae8c94eb60d2b3c
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_spike2
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 899
+        width: 88
+        height: 105
+      alignment: 9
+      pivot: {x: 0.48464298, y: 0.101018995}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db0c978aa06ebc2498b91cd77f93bc24
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_spike3
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 842
+        width: 120
+        height: 176
+      alignment: 9
+      pivot: {x: 0.45495364, y: 0.11608401}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea376daa52a3c694489fc82b8948a9fa
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_spike4
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 891
+        width: 70
+        height: 118
+      alignment: 9
+      pivot: {x: 0.4613883, y: 0.06480847}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 013b3c7bcb3d128448ca62eb4bb93b3c
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_eye_patch
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 902
+        width: 92
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 324df9086e39b5a488b82f9af667ee21
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_head
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 795
+        width: 272
+        height: 220
+      alignment: 9
+      pivot: {x: 0.48509485, y: 0.93612784}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b87160bf833015745be0790237aae400
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_jaw_L
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 651
+        width: 110
+        height: 167
+      alignment: 9
+      pivot: {x: 0.78256184, y: 0.4271708}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a90dfb2db7240f49900585a3a6e829f
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_jaw_M
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 637
+        width: 178
+        height: 196
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3fcbe3823e3ac4438484d0cd20b701f
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_jaw_R
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 652
+        width: 128
+        height: 168
+      alignment: 9
+      pivot: {x: 0.2994039, y: 0.7010985}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3f873db5274af4f4588a8049413320cb
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_mouth1
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 700
+        width: 258
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5, y: 0.66216433}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8dfb10848ce15844d9518c2f4f6edb47
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_hand_up_L
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 426
+        width: 105
+        height: 170
+      alignment: 9
+      pivot: {x: 0.5257403, y: 0.9213131}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 921f69e4a77b3e248bd29da1e9aacb7c
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_hand_low_L
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 435
+        width: 128
+        height: 157
+      alignment: 9
+      pivot: {x: 0.49999976, y: 0.92176884}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 510550e45f891ab4f94a05a710ca8c76
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_elbow
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 522
+        width: 79
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c0ed6492daf1044ca86fea7705acb10
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_finger_2_L
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 492
+        width: 64
+        height: 102
+      alignment: 9
+      pivot: {x: 0.47888422, y: 0.8974651}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7eac0337bec8c37449846548cf32a3b6
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_mouth_2
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 574
+        width: 258
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.96599394}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de487c752943eb04d8f9f84e5b54d21b
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_finger_1_L
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 430
+        width: 55
+        height: 80
+      alignment: 9
+      pivot: {x: 0.20515303, y: 0.8378452}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b55eac835f0ecb41a10282357784090
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_hand_up_R
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 230
+        width: 106
+        height: 171
+      alignment: 9
+      pivot: {x: 0.56374407, y: 0.9346549}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf2e6b7291048ab4fbbd5cb5bd64d633
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_hand_low_R
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 246
+        width: 128
+        height: 155
+      alignment: 9
+      pivot: {x: 0.47888446, y: 0.9184925}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 961bc25d6e2b8e045b4f097597645e70
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_finger_1_R
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 288
+        width: 49
+        height: 85
+      alignment: 9
+      pivot: {x: 0.77579296, y: 0.86566734}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93da1e28692429d44b4661846cd7a035
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_finger_2_R
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 284
+        width: 57
+        height: 106
+      alignment: 9
+      pivot: {x: 0.50000054, y: 0.88246673}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b034ca357f4f6b64aa07679c520f9602
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_glow_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 112
+        width: 116
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f16507206297b224686e2b9f89ff51bc
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_glow_2
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 107
+        width: 128
+        height: 85
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a71ddd5a869d8734bb2e2937f73dc965
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_body_22
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 134
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b007dfc330e0fe478a3310cc8e53ab2
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_glow_3
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 75
+        width: 99
+        height: 99
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a78468d0aa3de7b40897d4fe6183042d
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_shadow
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 6
+        width: 335
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe8a68262db3cd84eb996000c384bf19
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m02e3_mouth3
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 460
+        width: 252
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 959f09ac9d6a1784496971bffcf458a7
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      m02e3_body_22: 21300044
+      m02e3_elbow: 21300024
+      m02e3_eye_patch: 21300008
+      m02e3_finger_1_L: 21300030
+      m02e3_finger_1_R: 21300036
+      m02e3_finger_2_L: 21300026
+      m02e3_finger_2_R: 21300038
+      m02e3_glow_1: 21300040
+      m02e3_glow_2: 21300042
+      m02e3_glow_3: 21300046
+      m02e3_hand_low_L: 21300022
+      m02e3_hand_low_R: 21300034
+      m02e3_hand_up_L: 21300020
+      m02e3_hand_up_R: 21300032
+      m02e3_head: 21300010
+      m02e3_jaw_L: 21300012
+      m02e3_jaw_M: 21300014
+      m02e3_jaw_R: 21300016
+      m02e3_mouth1: 21300018
+      m02e3_mouth3: 21300050
+      m02e3_mouth_2: 21300028
+      m02e3_shadow: 21300048
+      m02e3_spike1: 21300000
+      m02e3_spike2: 21300002
+      m02e3_spike3: 21300004
+      m02e3_spike4: 21300006
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

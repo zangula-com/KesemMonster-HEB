@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XMLLevel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
+	monsterInputType="SoundLetter"
+	CollectableMonster=""
+	SegmentTime="9"
+	HideCallout="1"
+	LettersGroup="6"
+	StoneType="1"
+>
+  <Segments>
+    <Segment spawnIds="22,91,3,90,60,2,89,92,21" SegmentTime="9">
+    	<!-- Puzzle One -->
+    	<MonsterRequiredLetters>
+    		<string>מֵ</string>
+    	</MonsterRequiredLetters>
+    	<MonsterAllLetters>
+    	</MonsterAllLetters>
+    	<Stones>
+    		<string>מֵ</string>
+    		<string>מֵ</string>
+			<string>מֵ</string>
+    		<string>מִי</string>
+			<string>מִי</string>
+			<string>מִי</string>
+			<string>בֶּ</string>
+			<string>בֶּ</string>
+			<string>בֶּ</string>
+    	</Stones>
+	</Segment>
+	<Segment spawnIds="22,91,3,90,60,2,89,92,21" SegmentTime="9">
+		<!-- Puzzle Two -->
+		<MonsterRequiredLetters>
+			<string>נֶ</string>
+		</MonsterRequiredLetters>
+	  	<MonsterAllLetters>
+	  	</MonsterAllLetters>
+	  	<Stones>
+        	<string>נֶ</string>
+        	<string>נֶ</string>
+			<string>נֶ</string>
+        	<string>נוֹ</string>
+			<string>נוֹ</string>
+			<string>נוֹ</string>
+			<string>כֶּ</string>
+			<string>כֶּ</string>
+			<string>כֶּ</string>
+      	</Stones>
+    </Segment>
+	<Segment spawnIds="22,91,3,90,60,2,89,92,21" SegmentTime="9">
+		<!-- Puzzle Three -->
+      	<MonsterRequiredLetters>
+			<string>בֶּ</string>
+	  	</MonsterRequiredLetters>
+	  	<MonsterAllLetters>
+	  	</MonsterAllLetters>
+	  	<Stones>
+			<string>בֶּ</string>
+	        <string>בֶּ</string>
+			<string>בֶּ</string>
+	        <string>בִּי</string>
+			<string>בִּי</string>
+			<string>בִּי</string>
+			<string>פֶ</string>
+			<string>פֶ</string>
+			<string>פֶ</string>
+      	</Stones>
+	</Segment>
+	<Segment spawnIds="22,91,3,90,60,2,89,92,21" SegmentTime="9">
+		<!-- Puzzle Four -->
+      	<MonsterRequiredLetters>
+			<string>פֶ</string>
+	  	</MonsterRequiredLetters>
+	  	<MonsterAllLetters>
+	  	</MonsterAllLetters>
+	  	<Stones>
+	        <string>פֶ</string>
+	        <string>פֶ</string>
+			<string>פֶ</string>
+	        <string>פוֹ</string>
+			<string>פוֹ</string>
+			<string>פוֹ</string>
+			<string>מֵ</string>
+			<string>מֵ</string>
+			<string>מֵ</string>
+      	</Stones>
+    </Segment>
+	<Segment spawnIds="22,91,3,90,60,2,89,92,21" SegmentTime="9">
+		<!-- Puzzle Five -->
+      	<MonsterRequiredLetters>
+			<string>כֶּ</string>
+	  	</MonsterRequiredLetters>
+	  	<MonsterAllLetters>
+	  	</MonsterAllLetters>
+	  	<Stones>
+	        <string>כֶּ</string>
+	        <string>כֶּ</string>
+			<string>כֶּ</string>
+	        <string>קוֹ</string>
+			<string>קוֹ</string>
+			<string>קוֹ</string>
+			<string>בֶּ</string>
+			<string>בֶּ</string>
+			<string>בֶּ</string>
+      	</Stones>
+	</Segment>
+  </Segments>
+</XMLLevel>

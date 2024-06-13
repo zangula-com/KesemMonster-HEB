@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &100100000
+Prefab:
+  m_ObjectHideFlags: 1
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications: []
+    m_RemovedComponents: []
+  m_ParentPrefab: {fileID: 0}
+  m_RootGameObject: {fileID: 1592155483050258}
+  m_IsPrefabParent: 1
+--- !u!1 &1592155483050258
+GameObject:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  serializedVersion: 5
+  m_Component:
+  - component: {fileID: 4392772177324138}
+  - component: {fileID: 114773172834256878}
+  - component: {fileID: 114542819254137710}
+  m_Layer: 0
+  m_Name: SingletonLoader
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4392772177324138
+Transform:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1592155483050258}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &114542819254137710
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1592155483050258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d61f319f72bbf54a985f758508a0024, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &114773172834256878
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 100100000}
+  m_GameObject: {fileID: 1592155483050258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74c28f5e673df8648bd24a54f160bbd6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  AppEnvironment: 1
+  tutorialHend: {fileID: 1000011664868240, guid: 4b5bc7145dc11aa409070a6565d77249,
+    type: 2}
+  Purchase_AllGame: com.cet.monsterofkesem.openallgame
+  AppId: Kesem
+  NumOfLevels: 140
+  FreeLevels: 7
+  keepLoginSessionDays: 30
+  checkNetworkTime: 10
+  ClickSound: {fileID: 8300000, guid: 2851a9ddacf9d0045b8ca3a5f55b2213, type: 3}
+  DefaultLevelTempletes: {fileID: 11400000, guid: 912abc312cf981b46926d742a5f8a283,
+    type: 2}
+  WebGLExtraTimeSegment: 0.4
+  TimerSeconds_Save: 10
+  TimerSeconds_Refresh: 30
+  crm_productId: e084d9b7-ee95-40c2-a1c6-a5cfe6a1db2c
+  s3_bucketName: ftm-state
+  s3_bucketRegion: eu-west-1
+  s3_IdentityPoolId: eu-west-1:627f4e2a-9682-4d5d-9ee3-5a41ea9abc03
+  s3_RetryLoadData: 4
+  xApi_active: 1
+  DEBUG_ACTIVE: 0
+  DEBUG_SKIP_SUBSCRIPTION: 0
+  DEBUG_LOG_ACTIVE: 0
+  NewMonster: {fileID: 0}
+  NextScene: 
+  ForceMiniGame: 0
+  MiniGameAsLevel: 0
+  ForceMonster: 0
+  DefaultMonster: 0
+  AutoStartMiniGame: 0

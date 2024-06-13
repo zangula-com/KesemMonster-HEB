@@ -1,0 +1,428 @@
+fileFormatVersion: 2
+guid: 2bb4d3bbe8f524a47b0cdf83b359fa52
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: m6e4_mouth_0
+  - first:
+      213: 21300002
+    second: m6e4_mouth_1
+  - first:
+      213: 21300004
+    second: m6e4_mouth_2
+  - first:
+      213: 21300006
+    second: m6e4_mouth_3
+  - first:
+      213: 21300008
+    second: m6e4_mouth_4
+  - first:
+      213: 21300010
+    second: m6e4_mouth_5
+  - first:
+      213: 21300012
+    second: m6e4_mouth_6
+  - first:
+      213: 21300014
+    second: m6e4_mouth_7
+  - first:
+      213: 21300016
+    second: m6e4_mouth_8
+  - first:
+      213: 21300018
+    second: m6e4_mouth_9
+  - first:
+      213: 21300020
+    second: m6e4_mouth_10
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: m6e4_mouth_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 362
+        width: 120
+        height: 150
+      alignment: 9
+      pivot: {x: 0.47, y: 0.7}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ab4170d9178dc94bb2ddf50a663f157
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e4_mouth_1
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 362
+        width: 120
+        height: 150
+      alignment: 9
+      pivot: {x: 0.47, y: 0.7}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 731dc8cfe67f21641acff1b245481cfc
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e4_mouth_2
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 362
+        width: 120
+        height: 150
+      alignment: 9
+      pivot: {x: 0.47, y: 0.7}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d27b5e9f0be0349459ff612c48298b69
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e4_mouth_3
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 362
+        width: 120
+        height: 150
+      alignment: 9
+      pivot: {x: 0.47, y: 0.7}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b3e06da7116c834fbd8a6045f6573d1
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e4_mouth_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 212
+        width: 120
+        height: 150
+      alignment: 9
+      pivot: {x: 0.47, y: 0.7}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 774c3b52390aaf24e95c2505a5f54b33
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e4_mouth_5
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 212
+        width: 120
+        height: 150
+      alignment: 9
+      pivot: {x: 0.47, y: 0.7}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcd541c99dc33e54a9014b1d9fd7de20
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e4_mouth_6
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 212
+        width: 120
+        height: 150
+      alignment: 9
+      pivot: {x: 0.47, y: 0.7}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a3da92ce1442144b9713bd5017c69f9
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e4_mouth_7
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 212
+        width: 120
+        height: 150
+      alignment: 9
+      pivot: {x: 0.47, y: 0.7}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5da161ec1f3057a4e842b802e18b8cc1
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e4_mouth_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 62
+        width: 120
+        height: 150
+      alignment: 9
+      pivot: {x: 0.47, y: 0.7}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57f88ce3756bb3847abb9a603bc73233
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e4_mouth_9
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 62
+        width: 120
+        height: 150
+      alignment: 9
+      pivot: {x: 0.47, y: 0.7}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f31029485912674a849154ea7e3cb12
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e4_mouth_10
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 62
+        width: 120
+        height: 150
+      alignment: 9
+      pivot: {x: 0.47, y: 0.7}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2241013c81a81964fbc43a6c8c5a699a
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      m6e4_mouth_0: 21300000
+      m6e4_mouth_1: 21300002
+      m6e4_mouth_10: 21300020
+      m6e4_mouth_2: 21300004
+      m6e4_mouth_3: 21300006
+      m6e4_mouth_4: 21300008
+      m6e4_mouth_5: 21300010
+      m6e4_mouth_6: 21300012
+      m6e4_mouth_7: 21300014
+      m6e4_mouth_8: 21300016
+      m6e4_mouth_9: 21300018
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

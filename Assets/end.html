@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title></title>
+	<meta charset="utf-8" />
+</head>
+<body>
+Loading...
+
+    <script src="//ebag.cet.ac.il/CetSso.js "></script>
+    <script src="//cdn.cet.ac.il/libs/jquery/2.1.1/jquery-2.1.1.min.js"></script>
+    <script src="//cdn.cet.ac.il/libs/jquery.validate/1.13.0/jquery.validate.js"></script>
+    <script src="//cdn.cet.ac.il/ui-services/login/js/cet.ui-services.login.full.js"></script>
+    <script src="//ebag.cet.ac.il/api/environment/settingsAsScript"></script>
+    <script src="//ebag.cet.ac.il/api/js/ofakim.api.js"></script>
+    <script src="//ebag.cet.ac.il/api/js/cookies.js"></script>
+
+    <script>
+        function onUserLogin(user) {
+
+            if (user != null) {
+                var userJson = JSON.stringify(user);
+                console.log(userJson);
+            }
+            else {
+
+            }
+        }
+
+        var _options = {
+            language: 'he',
+            hasIdm: true,
+            siteKey: 'KesemMonsters',
+            siteName: 'KesemMonsters',
+            url: '',
+            container: $('body'),
+            setSSLiframeFromEbag: true,
+            onLogin: function (u) {
+                onUserLogin(u);
+            },
+            onLoginReady: function (u) {
+                onUserLogin(cet.uiServices.authentication.getLoggedUser());
+            }
+        };
+    </script>
+</body>
+</html>

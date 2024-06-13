@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XMLLevel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
+	monsterInputType="LetterInWord"
+	CollectableMonster=""
+	SegmentTime="9"
+	HideCallout="1"
+	LettersGroup="6"
+	StoneType="1"
+>
+  <Segments>
+    <Segment spawnIds="" SegmentTime="7">
+      <!-- Puzzle One -->
+	  <MonsterRequiredLetters>
+		<string>בִי</string>
+	  </MonsterRequiredLetters>
+	  <MonsterAllLetters>
+		<string>גְ</string>
+		<string>X</string>
+		<string>נָ</string>
+		<string>ה</string>
+	  </MonsterAllLetters>
+	  <Stones>
+        <string spawnId="68">בִי</string>
+        <string spawnId="83">בִי</string>
+        <string spawnId="92">בִי</string>
+		<string spawnId="91">פִי</string>
+		<string spawnId="82">פִי</string>
+		<string spawnId="93">פִי</string>
+		<string spawnId="94">נִי</string>
+		<string spawnId="65">נִי</string>
+		<string spawnId="69">נִי</string>
+		<string spawnId="72">ShowCallout</string>
+      </Stones>
+    </Segment>
+	<Segment spawnIds="" SegmentTime="9">
+      <!-- Puzzle Two -->
+	  <MonsterRequiredLetters>
+		<string>אִ</string>
+	  </MonsterRequiredLetters>
+	  <MonsterAllLetters>
+		<string>X</string>
+		<string>שָׁ</string>
+		<string>ה</string>
+	  </MonsterAllLetters>
+	  <Stones>
+        <string spawnId="65">אִ</string>
+        <string spawnId="82">אִ</string>
+        <string spawnId="91">אִ</string>
+		<string spawnId="92">צִי</string>
+		<string spawnId="83">צִי</string>
+		<string spawnId="94">צִי</string>
+		<string spawnId="93">ע</string>
+		<string spawnId="68">ע</string>
+		<string spawnId="72">ע</string>
+		<string spawnId="69">FreezeTime</string>
+      </Stones>
+    </Segment>
+	<Segment spawnIds="" SegmentTime="9">
+      <!-- Puzzle Three -->
+	  <MonsterRequiredLetters>
+		<string>קִי</string>
+	  </MonsterRequiredLetters>
+	  <MonsterAllLetters>
+		<string>X</string>
+		<string>ר</string>
+	  </MonsterAllLetters>
+	  <Stones>
+        <string spawnId="88">קִי</string>
+        <string spawnId="93">קִי</string>
+        <string spawnId="67">קִי</string>
+		<string spawnId="85">גִי</string>
+		<string spawnId="45">גִי</string>
+		<string spawnId="66">גִי</string>
+		<string spawnId="59">פִי</string>
+		<string spawnId="94">פִי</string>
+		<string spawnId="36">פִי</string>
+		<string spawnId="61">ShowCallout</string>
+      </Stones>
+    </Segment>
+	<Segment spawnIds="" SegmentTime="9">
+      <!-- Puzzle Four -->
+	  <MonsterRequiredLetters>
+		<string>מִי</string>
+	  </MonsterRequiredLetters>
+	  <MonsterAllLetters>
+		<string>תַ</string>
+		<string>לְ</string>
+		<string>X</string>
+		<string>ד</string>
+	  </MonsterAllLetters>
+	  <Stones>
+        <string spawnId="85">מִי</string>
+        <string spawnId="94">מִי</string>
+        <string spawnId="66">מִי</string>
+		<string spawnId="88">לִי</string>
+		<string spawnId="36">לִי</string>
+		<string spawnId="67">לִי</string>
+		<string spawnId="61">רִי</string>
+		<string spawnId="93">רִי</string>
+		<string spawnId="45">רִי</string>
+		<string spawnId="59">FreezeTime</string>
+      </Stones>
+    </Segment>
+	<Segment spawnIds="" SegmentTime="9">
+      <!-- Puzzle Five -->
+	  <MonsterRequiredLetters>
+		<string>כִּ</string>
+	  </MonsterRequiredLetters>
+	  <MonsterAllLetters>
+		<string>X</string>
+		<string>בְ</string>
+		<string>שָׂ</string>
+		<string>ה</string>
+	  </MonsterAllLetters>
+	  <Stones>
+        <string spawnId="85">כִּ</string>
+        <string spawnId="94">כִּ</string>
+        <string spawnId="66">כִּ</string>
+		<string spawnId="88">קִי</string>
+		<string spawnId="36">קִי</string>
+		<string spawnId="67">קִי</string>
+		<string spawnId="61">גִי</string>
+		<string spawnId="93">גִי</string>
+		<string spawnId="45">גִי</string>
+		<string spawnId="59">ShowCallout</string>
+      </Stones>
+    </Segment>
+  </Segments>
+</XMLLevel>

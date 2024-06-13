@@ -1,0 +1,578 @@
+fileFormatVersion: 2
+guid: d6d6d504db9d145059af8110ac8a0f3a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: m6e3_mouth_0
+  - first:
+      213: 21300002
+    second: m6e3_mouth_1
+  - first:
+      213: 21300004
+    second: m6e3_mouth_2
+  - first:
+      213: 21300006
+    second: m6e3_mouth_3
+  - first:
+      213: 21300008
+    second: m6e3_mouth_4
+  - first:
+      213: 21300010
+    second: m6e3_mouth_5
+  - first:
+      213: 21300012
+    second: m6e3_mouth_6
+  - first:
+      213: 21300014
+    second: m6e3_mouth_7
+  - first:
+      213: 21300016
+    second: m6e3_mouth_8
+  - first:
+      213: 21300018
+    second: m6e3_mouth_9
+  - first:
+      213: 21300020
+    second: m6e3_mouth_10
+  - first:
+      213: 21300022
+    second: m6e3_mouth_11
+  - first:
+      213: 21300024
+    second: m6e3_mouth_12
+  - first:
+      213: 21300026
+    second: m6e3_mouth_13
+  - first:
+      213: 21300028
+    second: m6e3_mouth_14
+  - first:
+      213: 21300030
+    second: m6e3_mouth_15
+  - first:
+      213: 21300032
+    second: m6e3_mouth_16
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: m6e3_mouth_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 804
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51645cc148def034d88efd1aa83ed612
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e3_mouth_1
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 804
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bab0125ba12d62744a9091fc9fa7cf31
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e3_mouth_2
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 804
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 673b3bac869a31346a114fea48fce6b7
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e3_mouth_3
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 804
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82502fe41c8ae9249ab523e638c16f15
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e3_mouth_4
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 804
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75396b6f8f912144f846207fb0f950e3
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e3_mouth_5
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 804
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0a13dbfffc3f1a4bacf1cb1b7546fd1
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e3_mouth_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 584
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d94680a1ade7221419659b8fb61e79d0
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e3_mouth_7
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 584
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15cd55183b3664641947cf59798841f0
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e3_mouth_8
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 584
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51324b408766cc547b99db6d12115503
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e3_mouth_9
+      rect:
+        serializedVersion: 2
+        x: 510
+        y: 584
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8f06b1bf304c0f4b92a7377f1bd58ad
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e3_mouth_10
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 584
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26e00d2b667f4934facd630d35a5ab35
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e3_mouth_11
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 364
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c3bf349b6365f444b75c423a413d34a
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e3_mouth_12
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 364
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5cb075c52fd1d674baf6b768fad5f76f
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e3_mouth_13
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 364
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70236de84a10930459e2de14e6ebfa73
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e3_mouth_14
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 144
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d966b09a779549499ed52a2b6216402
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e3_mouth_15
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 144
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28c203844eeb2de4598f81fffad29a15
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e3_mouth_16
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 144
+        width: 170
+        height: 220
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb67daa827da3ef41806e4dd9471f61b
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      m6e3_mouth_0: 21300000
+      m6e3_mouth_1: 21300002
+      m6e3_mouth_10: 21300020
+      m6e3_mouth_11: 21300022
+      m6e3_mouth_12: 21300024
+      m6e3_mouth_13: 21300026
+      m6e3_mouth_14: 21300028
+      m6e3_mouth_15: 21300030
+      m6e3_mouth_16: 21300032
+      m6e3_mouth_2: 21300004
+      m6e3_mouth_3: 21300006
+      m6e3_mouth_4: 21300008
+      m6e3_mouth_5: 21300010
+      m6e3_mouth_6: 21300012
+      m6e3_mouth_7: 21300014
+      m6e3_mouth_8: 21300016
+      m6e3_mouth_9: 21300018
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

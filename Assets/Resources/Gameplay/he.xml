@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Local xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+>
+	<VoiceTutorial>
+		<Text Id="1" Part="1"><![CDATA[שלום!
+אני קסם
+]]></Text>
+		<Text Id="1" Part="2"><![CDATA[ברוכים הבאים]]></Text>
+
+		<Text Id="1" Part="3"><![CDATA[לממלכת
+המפלצות
+הקסומות
+]]></Text>
+
+		<Text Id="2" Part="1"><![CDATA[איזה כיף
+שהצטרפתם
+אלי
+]]></Text>
+		<Text Id="2" Part="2"><![CDATA[ביחד נוכל
+לעזור למפלצות
+הקסומות לגדול
+]]></Text>
+
+		<Text Id="3" Part="1"><![CDATA[אז מה אתם
+אומרים
+שנתחיל
+במשימה?
+]]></Text>
+
+		<Text Id="4" Part="1"><![CDATA[לחצו בבקשה
+כאן על השלב
+הראשון
+]]></Text>
+
+		<Text Id="5" Part="1"><![CDATA[נהדר!
+]]></Text>
+
+		<Text Id="6" Part="1"><![CDATA[זוהי ביצה של
+מפלצת מדנט
+]]></Text>
+		<Text Id="6" Part="2"><![CDATA[והיא נורא
+רעבה...
+]]></Text>
+
+		<Text Id="7" Part="1"><![CDATA[גררו אליה את
+האבל עם
+האות ת
+]]></Text>
+
+		<Text Id="8" Part="1"><![CDATA[כל הכבוד!
+]]></Text>
+
+		<Text Id="9" Part="1"><![CDATA[אפשר גם
+לחבר שתי
+אבנים שיש
+בהן אותה האות
+]]></Text>
+		<Text Id="9" Part="2"><![CDATA[ולתת למפלצת
+את שתיהן יחד
+]]></Text>
+
+		<Text Id="10" Part="1"><![CDATA[נפלא!
+]]></Text>
+
+		<Text Id="11" Part="1"><![CDATA[עכשיו נסו
+בעצמכם
+]]></Text>
+
+		<Text Id="12" Part="1"><![CDATA[וואו זה היה
+ממש כיף!
+]]></Text>
+
+		<Text Id="13" Part="1"><![CDATA[כשמסיימים
+שלב המפלצת גדלה
+]]></Text>
+
+		<Text Id="14" Part="1"><![CDATA[רוצים לדעת
+איזו מפלצת
+מסתתרת בתוך
+הביצה?
+]]></Text>
+		<Text Id="14" Part="2"><![CDATA[המשיכו לשחק
+ותגלו
+]]></Text>
+
+		<Text Id="15" Part="1"><![CDATA[רוצים לגלות
+מפלצות
+חדשות
+ומגניבות?
+]]></Text>
+		<Text Id="15" Part="2"><![CDATA[שחקו בשלבים
+נוספים כדי
+לגלות!
+]]></Text>
+
+      </VoiceTutorial>
+</Local>

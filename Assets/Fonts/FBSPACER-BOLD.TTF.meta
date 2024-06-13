@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: 83a5a263fd28ddd4c88c8089e848eb5b
+timeCreated: 1495442270
+licenseType: Pro
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: FbSpacer
+  fontNames:
+  - FbSpacer
+  fallbackFontReferences: []
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

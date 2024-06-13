@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XMLLevel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
+	monsterInputType="Word"
+	CollectableMonster=""
+	SegmentTime="13"
+	HideCallout="-1"
+	LettersGroup="2"
+	StoneType="1"
+>
+	<Segments>
+		<Segment spawnIds="" SegmentTime="13">
+			<!-- Puzzle One -->
+			<MonsterRequiredLetters>
+				<string>מָ</string>
+				<string>חֲ</string>
+				<string>קָה</string>
+			</MonsterRequiredLetters>
+			<MonsterAllLetters>
+			</MonsterAllLetters>
+			<Stones>
+				<string spawnId="14">מָ</string>
+				<string spawnId="82">חֲ</string>
+				<string spawnId="83">קָה</string>
+				<string spawnId="15" bonusScore="275" >BonusLetter</string>
+			</Stones>
+    </Segment>
+	<Segment spawnIds="" SegmentTime="13">
+		<!-- Puzzle Two -->
+		<MonsterRequiredLetters>
+			<string>אַ</string>
+			<string>יָ</string>
+			<string>לָה</string>
+		</MonsterRequiredLetters>
+		<MonsterAllLetters>
+		</MonsterAllLetters>
+		<Stones>
+			<string spawnId="63">אַ</string>
+			<string spawnId="64">יָ</string>
+			<string spawnId="16">לָה</string>
+			<string spawnId="17">MagnetLetter</string>
+		</Stones>
+    </Segment>
+	<Segment spawnIds="" SegmentTime="13">
+		<!-- Puzzle Three -->
+		<MonsterRequiredLetters>
+			<string>קָ</string>
+			<string>רַ</string>
+			<string>חַ</string>
+			<string>ת</string>
+		</MonsterRequiredLetters>
+		<MonsterAllLetters>
+		</MonsterAllLetters>
+		<Stones>
+			<string spawnId="75">קָ</string>
+			<string spawnId="57">רַ</string>
+			<string spawnId="56">חַ</string>
+			<string spawnId="74">ת</string>
+			<string spawnId="60" bonusScore="275" >BonusLetter</string>
+		</Stones>
+    </Segment>
+	<Segment spawnIds="" SegmentTime="13">
+		<!-- Puzzle Four -->
+		<MonsterRequiredLetters>
+			<string>לָ</string>
+			<string>מָה</string>
+		</MonsterRequiredLetters>
+		<MonsterAllLetters>
+		</MonsterAllLetters>
+		<Stones>
+			<string spawnId="7">לָ</string>
+			<string spawnId="57">מָה</string>
+			<string spawnId="56">שַׁ</string>
+			<string spawnId="6">לָה</string>
+			<string spawnId="60">MagnetLetter</string>
+		</Stones>
+	</Segment>
+	<Segment spawnIds="" SegmentTime="13">
+		<!-- Puzzle Five -->
+		<MonsterRequiredLetters>
+			<string>שָׁ</string>
+			<string>ם</string>
+		</MonsterRequiredLetters>
+		<MonsterAllLetters>
+		</MonsterAllLetters>
+		<Stones>
+			<string spawnId="69">שָׁ</string>
+			<string spawnId="82">ם</string>
+			<string spawnId="83">מַ</string>
+			<string spawnId="72">רָ</string>
+			<string spawnId="54">MagnetLetter</string>
+			<string spawnId="55" bonusScore="275" >BonusLetter</string>
+		</Stones>
+    </Segment>
+  </Segments>
+</XMLLevel>

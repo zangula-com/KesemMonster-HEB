@@ -1,0 +1,153 @@
+<html>
+<head>
+    <title>MOK - IDM</title>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+<!--	<script src="https://login.cet.ac.il/Scripts/login.js?1498633261348"></script> -->
+<!--	<script src="https://ebag.cet.ac.il/CetSso.js?1498633261348"></script> -->
+
+
+<style>
+body {
+     background-image: url("background.png");
+     background-repeat: no-repeat;
+	 background-position: center top;
+	 background-attachment: fixed;
+	 background-color: #064280;
+	 background-size: auto 100% ;
+} 
+</style>
+</head>
+<body background="">
+<script type="text/javascript">
+checkVerDate()
+
+function checkVerDate() {
+	try {
+		var urlParams = new URLSearchParams(window.location.search);
+		var isHave = urlParams.has('ver'); // true
+		if(!isHave) {
+			var newUrl = window.location.toString();
+			var n = newUrl.indexOf("?");
+			if(n == -1) {
+				newUrl += "?"
+			}
+			newUrl += "&ver=" + new Date().getTime();
+			window.location.replace(newUrl);
+		} 
+    } catch(e) {
+
+	}
+}
+
+
+window.onload = function() {
+    var head = document.getElementsByTagName("head")[0];
+    var script = document.createElement("script"); 
+    script.setAttribute("type", "text/javascript");
+    script.setAttribute("src", "https://ebag" + getEnvironment() + ".cet.ac.il/CetSso.js?ver=" + new Date().getTime());
+
+    head.addEventListener("load", function(event) {
+        if (event.target.nodeName === "SCRIPT") {
+
+        }
+    }, true);
+    head.appendChild(script); 
+}
+
+function getEnvironment() {
+	var url = window.location.host;
+	var environment = '';
+	if (url.indexOf('.dev.') > -1) {
+		environment = '.dev';
+	} else if (url.indexOf('.testing.') > -1) {
+		environment = '.testing';
+	} else if (url.indexOf('.staging.') > -1) {
+		environment = '.staging';
+	} else if (url.indexOf('.preprod.') > -1) {
+		environment = '.preprod';
+	}
+	return environment;
+}
+
+if (window.addEventListener) {
+    window.addEventListener('message', ssoMessagesReceiver, false);
+} else {
+    window.attachEvent('onmessage', ssoMessagesReceiver);
+}
+
+ function ssoMessagesReceiver(e) {
+	if (e.data.sender === 'CetSSO' && e.data.action) {
+		switch (e.data.action) {
+			case 'ready':
+				callBack("ready");
+				break;
+			case 'cookieChanged':
+				break;
+			case 'ssoLogout':
+				callBack("logout");
+				var url =  "https://lgn.edu.gov.il/nidp/jsp/logoutSuccess.jsp?wa=wsignout1.0&logoutURL=http%3a%2f%2fmok.cet.ac.il%2fidm%2fidm_ftm.html%3f&wreply=https%3a%2f%2flogin.cet.ac.il%2fCET%2fSilentLogout";
+				window.location.replace(url);
+				break;
+			case 'ssoSessionInfo':
+				if(e.data.sessionInfo) {
+					var userJson = JSON.stringify(e.data.sessionInfo);
+					callBack("sessionInfo?&user=" + encodeURIComponent(userJson));
+				} else {
+//					callBack("sessionInfo?&user={}");
+				}
+				break;
+		}
+	}
+ }
+
+function callBack(json)
+{
+//	console.log(json);
+//	alert(json);
+	window.location.href = "uniwebview://" + json;
+}
+
+function login()
+{
+	CetSso.loginWithIdm();
+//	CET.Authentication.LogMeIn("IDM");
+}
+
+function logout()
+{
+//	alert("LogOut Clicked")
+	CetSso.logout(null, true);
+//	CET.Authentication.SilenceLogMeOut();
+}
+
+
+function close()
+{
+	callBack("close");
+}
+
+</script>
+<form>
+<!--
+<table width="100%">
+	<tr>
+		<td align="center"> 
+			<input type="button" value="Login" onclick="login()" />
+			&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+			<input type="button" value="Logout" onclick="logout()" />
+		</td>
+	</tr>
+	<tr><td>&nbsp;</td></tr>
+	<tr><td>&nbsp;</td></tr>
+	<tr>
+		<td align="center"> 
+			<input type="button" value="Close Window" onclick="close()" />
+		</td>
+	</tr>
+<table>
+-->
+</form>
+</body>
+</html>

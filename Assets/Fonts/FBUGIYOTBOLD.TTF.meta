@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: c9e8a59a849e44c429504c94db3364ac
+timeCreated: 1494316984
+licenseType: Pro
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: FbUgiyot
+  fontNames:
+  - FbUgiyot
+  fallbackFontReferences: []
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

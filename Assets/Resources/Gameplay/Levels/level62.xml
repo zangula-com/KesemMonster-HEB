@@ -1,0 +1,104 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XMLLevel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
+	monsterInputType="SoundLetter"
+	CollectableMonster=""
+	SegmentTime="9"
+	HideCallout="1"
+	LettersGroup="5"
+	StoneType="1"
+>
+  <Segments>
+    <Segment spawnIds="" SegmentTime="9">
+    	<!-- Puzzle One -->
+    	<MonsterRequiredLetters>
+    		<string>זְ</string>
+    	</MonsterRequiredLetters>
+    	<MonsterAllLetters>
+    	</MonsterAllLetters>
+    	<Stones>
+    		<string spawnId="1">זְ</string>
+    		<string spawnId="86">זְ</string>
+    		<string spawnId="92">ף</string>
+			<string spawnId="0">ף</string>
+			<string spawnId="22">גָ</string>
+			<string spawnId="91">גָ</string>
+			<string spawnId="87">ו</string>
+			<string spawnId="21">ו</string>
+    	</Stones>
+	</Segment>
+	<Segment spawnIds="20,75,15,23,74,14,11,12,60" SegmentTime="9">
+		<!-- Puzzle Two -->
+		<MonsterRequiredLetters>
+			<string>טְ</string>
+		</MonsterRequiredLetters>
+	  	<MonsterAllLetters>
+	  	</MonsterAllLetters>
+	  	<Stones>
+        	<string>טְ</string>
+        	<string>טְ</string>
+			<string>טְ</string>
+        	<string>גָ</string>
+			<string>גָ</string>
+			<string>גָ</string>
+			<string>תַ</string>
+			<string>תַ</string>
+			<string>תַ</string>
+      	</Stones>
+    </Segment>
+	<Segment spawnIds="0,1,21,22,86,87,91,92" SegmentTime="9">
+		<!-- Puzzle Three -->
+      	<MonsterRequiredLetters>
+			<string>צָ</string>
+	  	</MonsterRequiredLetters>
+	  	<MonsterAllLetters>
+	  	</MonsterAllLetters>
+	  	<Stones>
+			<string>צָ</string>
+	        <string>צָ</string>
+	        <string>שָׁ</string>
+			<string>שָׁ</string>
+			<string>ס</string>
+			<string>ס</string>
+			<string>ץ</string>
+			<string>ץ</string>
+      	</Stones>
+	</Segment>
+	<Segment spawnIds="20,75,15,23,74,14,11,12,60" SegmentTime="9">
+		<!-- Puzzle Four -->
+      	<MonsterRequiredLetters>
+			<string>וְ</string>
+	  	</MonsterRequiredLetters>
+	  	<MonsterAllLetters>
+	  	</MonsterAllLetters>
+	  	<Stones>
+	        <string>וְ</string>
+	        <string>וְ</string>
+	        <string>וְ</string>
+			<string>זַ</string>
+			<string>זַ</string>
+			<string>זַ</string>
+			<string>יָ</string>
+			<string>יָ</string>
+			<string>יָ</string>
+      	</Stones>
+    </Segment>
+	<Segment spawnIds="0,1,21,22,86,87,91,92" SegmentTime="9">
+		<!-- Puzzle Five -->
+      	<MonsterRequiredLetters>
+			<string>שָׂ</string>
+	  	</MonsterRequiredLetters>
+	  	<MonsterAllLetters>
+	  	</MonsterAllLetters>
+	  	<Stones>
+	        <string>שָׂ</string>
+	        <string>שָׂ</string>
+	        <string>צַ</string>
+			<string>צַ</string>
+			<string>פ</string>
+			<string>פ</string>
+			<string>בַּ</string>
+			<string>בַּ</string>
+      	</Stones>
+	</Segment>
+  </Segments>
+</XMLLevel>

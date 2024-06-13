@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XMLDressing> 
+  <categories>
+    <category id="1" zOrder="5">
+      <items>
+        <item id="11" openInLevel="3" />
+        <item id="12" openInLevel="17" />
+        <item id="13" openInLevel="45" />
+        <item id="14" openInLevel="73" />
+        <item id="15" openInLevel="87" />
+
+      </items>
+    </category>
+
+    <category id="2" zOrder="-3">
+      <items>
+        <item id="21" openInLevel="31" />
+        <item id="22" openInLevel="59" />
+        <item id="23" openInLevel="101" />
+        <item id="24" openInLevel="115" />
+        <item id="25" openInLevel="129" />
+      </items>
+    </category>
+
+  </categories>
+</XMLDressing>

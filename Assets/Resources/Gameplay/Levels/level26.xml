@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XMLLevel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
+	monsterInputType="SoundWord"
+	CollectableMonster="Hypnosis"
+	SegmentTime="13"
+	HideCallout="-1"
+	LettersGroup="2"
+	StoneType="1"
+>
+	<Segments>
+		<Segment spawnIds="21,60,22" SegmentTime="13">
+			<!-- Puzzle One -->
+			<MonsterRequiredLetters>
+				<string>מָ</string>
+				<string>חֲ</string>
+				<string>קָה</string>
+			</MonsterRequiredLetters>
+			<MonsterAllLetters>
+			</MonsterAllLetters>
+			<Stones>
+				<string>מָ</string>
+				<string>חֲ</string>
+				<string>קָה</string>
+			</Stones>
+    </Segment>
+	<Segment spawnIds="90,55,96" SegmentTime="13">
+		<!-- Puzzle Two -->
+		<MonsterRequiredLetters>
+			<string>אַ</string>
+			<string>יָ</string>
+			<string>לָה</string>
+		</MonsterRequiredLetters>
+		<MonsterAllLetters>
+		</MonsterAllLetters>
+		<Stones>
+			<string>אַ</string>
+			<string>יָ</string>
+			<string>לָה</string>
+		</Stones>
+    </Segment>
+	<Segment spawnIds="75,57,56,74" SegmentTime="13">
+		<!-- Puzzle Three -->
+		<MonsterRequiredLetters>
+			<string>קָ</string>
+			<string>רַ</string>
+			<string>חַ</string>
+			<string>ת</string>
+		</MonsterRequiredLetters>
+		<MonsterAllLetters>
+		</MonsterAllLetters>
+		<Stones>
+			<string>קָ</string>
+			<string>רַ</string>
+			<string>חַ</string>
+			<string>ת</string>
+		</Stones>
+    </Segment>
+	<Segment spawnIds="59,93,36" SegmentTime="13">
+		<!-- Puzzle Four -->
+		<MonsterRequiredLetters>
+			<string>לָ</string>
+			<string>מָה</string>
+		</MonsterRequiredLetters>
+		<MonsterAllLetters>
+		</MonsterAllLetters>
+		<Stones>
+			<string>לָ</string>
+			<string>מָה</string>
+			<string>רָה</string>
+		</Stones>
+	</Segment>
+	<Segment spawnIds="61,94,45" SegmentTime="13">
+		<!-- Puzzle Five -->
+		<MonsterRequiredLetters>
+			<string>שָׁ</string>
+			<string>ם</string>
+		</MonsterRequiredLetters>
+		<MonsterAllLetters>
+		</MonsterAllLetters>
+		<Stones>
+			<string>שָׁ</string>
+			<string>ם</string>
+			<string>מַ</string>
+		</Stones>
+    </Segment>
+  </Segments>
+</XMLLevel>

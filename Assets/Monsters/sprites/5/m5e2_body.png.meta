@@ -1,0 +1,753 @@
+fileFormatVersion: 2
+guid: b2457145eb1cf48f8835dd62256a8f66
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: m5e2_body_top
+  - first:
+      213: 21300002
+    second: m5e2_cheek
+  - first:
+      213: 21300004
+    second: m5e2_body_2
+  - first:
+      213: 21300006
+    second: m5e2_dots
+  - first:
+      213: 21300008
+    second: m5e2_leaf1
+  - first:
+      213: 21300010
+    second: m5e2_body_bottom
+  - first:
+      213: 21300012
+    second: m5e2_hair_1_2
+  - first:
+      213: 21300014
+    second: m5e2_hair1_1
+  - first:
+      213: 21300016
+    second: m5e2_hair_2_1
+  - first:
+      213: 21300018
+    second: m5e2_leaf2
+  - first:
+      213: 21300020
+    second: m5e2_brow1
+  - first:
+      213: 21300022
+    second: m5e2_brow2
+  - first:
+      213: 21300024
+    second: m5e2_hair_2_2
+  - first:
+      213: 21300026
+    second: m5e2_butter1
+  - first:
+      213: 21300028
+    second: m5e2_butter2
+  - first:
+      213: 21300030
+    second: m5e2_butter3
+  - first:
+      213: 21300032
+    second: m5e2_leaf3
+  - first:
+      213: 21300034
+    second: m5e2_shadow
+  - first:
+      213: 21300036
+    second: m5e2_leaf2_shad
+  - first:
+      213: 21300038
+    second: m5e2_leaf3_shad
+  - first:
+      213: 21300040
+    second: m5e2_butter2a
+  - first:
+      213: 21300042
+    second: m5e2_butter1a
+  - first:
+      213: 21300044
+    second: m5e2_hair-2_3
+  - first:
+      213: 21300046
+    second: m5e2_mouth_tongue
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: -1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 16
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: m5e2_body_top
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 834
+        width: 261
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8a6ef68165684646bd64ffb2474e638
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_cheek
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 872
+        width: 140
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1523d6352d0d94844ac6cffb60ecd42b
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_body_2
+      rect:
+        serializedVersion: 2
+        x: 638
+        y: 997
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1354138ef9cf014b85f8578dc0e6db4
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_dots
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 987
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c170a0feeab290045b6ab74549ada68e
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_leaf1
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 859
+        width: 277
+        height: 154
+      alignment: 9
+      pivot: {x: 0.948281, y: 0.049959257}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ff97d9362e7be6947be7584764a9fd7c
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_body_bottom
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 512
+        width: 373
+        height: 308
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 18da03febe88c0f44be6d12f710d80f7
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_hair_1_2
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 689
+        width: 126
+        height: 136
+      alignment: 9
+      pivot: {x: 0.9469154, y: 0.9671375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 897e7c8b0bdce314d8d17e261452a2ff
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_hair1_1
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 727
+        width: 100
+        height: 96
+      alignment: 9
+      pivot: {x: 0.93316466, y: 0.048787434}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a06853d5a2ac6444ea1e5bc2e720e265
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_hair_2_1
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 691
+        width: 68
+        height: 164
+      alignment: 9
+      pivot: {x: 0.9459058, y: 0.042184226}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9d534d70e3f09024580467e6ba15ee5e
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_leaf2
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 592
+        width: 233
+        height: 260
+      alignment: 9
+      pivot: {x: 0.95857126, y: 0.050175592}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19c515817d0117c43bad542305eac1ed
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_brow1
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 573
+        width: 53
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd99d6bec4d58234d97b42348b7a5a7f
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_brow2
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 568
+        width: 52
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e9be564268151e640858f58b5791ead8
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_hair_2_2
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 587
+        width: 216
+        height: 81
+      alignment: 9
+      pivot: {x: 0.9478706, y: 0.1613114}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7dcffc6bed18e14c99ecafdc25a63e8
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_butter1
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 390
+        width: 104
+        height: 127
+      alignment: 9
+      pivot: {x: 0.5911161, y: 0.043030027}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc9515ad3846559438cdecfac6a0d2d7
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_butter2
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 388
+        width: 144
+        height: 103
+      alignment: 9
+      pivot: {x: 0.4757665, y: 0.06926838}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1667a6dd9b7198647b37d552cb6c8044
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_butter3
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 325
+        width: 66
+        height: 19
+      alignment: 9
+      pivot: {x: 0.45186177, y: 0.65070385}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: baff868c8b1f2f14d9efb1ee7410dbc0
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_leaf3
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 259
+        width: 224
+        height: 321
+      alignment: 9
+      pivot: {x: 0.0036664691, y: 0.01870642}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8bb41daf21c3e9459bd8db360a1b4d3
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_shadow
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 14
+        width: 401
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d47c8c4e9d427941a380f16492c13e1
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_leaf2_shad
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1
+        width: 215
+        height: 210
+      alignment: 9
+      pivot: {x: 0.91637504, y: 0.1218406}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 920e95e7c7f94a2439587951426f3df6
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_leaf3_shad
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 0
+        width: 192
+        height: 221
+      alignment: 9
+      pivot: {x: 0.14655049, y: 0.08839609}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fb5b084279757044a36cb07f24d1e50
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_butter2a
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 117
+        width: 151
+        height: 110
+      alignment: 9
+      pivot: {x: 0.48130283, y: 0.96199024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 002f4317e6d3d0143bb65b780f22154d
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_butter1a
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 98
+        width: 105
+        height: 129
+      alignment: 9
+      pivot: {x: 0.5672209, y: 0.9596024}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c13f041549bb341449373fad0cfd0f0d
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_hair-2_3
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 540
+        width: 239
+        height: 44
+      alignment: 9
+      pivot: {x: 0.9841283, y: 0.77367884}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 22e0ad4202dee5540a17fb484e58fdd2
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m5e2_mouth_tongue
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 122
+        width: 79
+        height: 103
+      alignment: 9
+      pivot: {x: 0.4999996, y: 0.92486113}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 354137272ff11684583ae25d76c690de
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      m5e2_body_2: 21300004
+      m5e2_body_bottom: 21300010
+      m5e2_body_top: 21300000
+      m5e2_brow1: 21300020
+      m5e2_brow2: 21300022
+      m5e2_butter1: 21300026
+      m5e2_butter1a: 21300042
+      m5e2_butter2: 21300028
+      m5e2_butter2a: 21300040
+      m5e2_butter3: 21300030
+      m5e2_cheek: 21300002
+      m5e2_dots: 21300006
+      m5e2_hair-2_3: 21300044
+      m5e2_hair1_1: 21300014
+      m5e2_hair_1_2: 21300012
+      m5e2_hair_2_1: 21300016
+      m5e2_hair_2_2: 21300024
+      m5e2_leaf1: 21300008
+      m5e2_leaf2: 21300018
+      m5e2_leaf2_shad: 21300036
+      m5e2_leaf3: 21300032
+      m5e2_leaf3_shad: 21300038
+      m5e2_mouth_tongue: 21300046
+      m5e2_shadow: 21300034
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

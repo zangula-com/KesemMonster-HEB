@@ -1,0 +1,91 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<XMLLevel xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" 
+	monsterInputType="LetterInWord"
+	CollectableMonster=""
+	SegmentTime="11"
+	HideCallout="-1"
+	LettersGroup="1"
+	StoneType="1"
+>
+  <Segments>
+    <Segment spawnIds="19,22,27" SegmentTime="11">
+      <!-- Puzzle One -->
+	  <MonsterRequiredLetters>
+		<string>מָ</string>
+	  </MonsterRequiredLetters>
+	  <MonsterAllLetters>
+		<string>קָ</string>
+		<string>X</string>
+		<string>ה</string>
+	  </MonsterAllLetters>
+	  <Stones>
+        <string>מָ</string>
+        <string>בַּ</string>
+        <string>ת</string>
+      </Stones>
+    </Segment>
+	<Segment spawnIds="" SegmentTime="11">
+      <!-- Puzzle Two -->
+	  <MonsterRequiredLetters>
+		<string>רָ</string>
+	  </MonsterRequiredLetters>
+	  <MonsterAllLetters>
+		<string>בָּ</string>
+		<string>X</string>
+		<string>ק</string>
+	  </MonsterAllLetters>
+	  <Stones>
+        <string spawnId="18">רָ</string>
+        <string spawnId="21">בָּ</string>
+        <string spawnId="26">תָ</string>
+      </Stones>
+    </Segment>
+	<Segment spawnIds="89,54,95" SegmentTime="11">
+      <!-- Puzzle Three -->
+	  <MonsterRequiredLetters>
+		<string>בַּ</string>
+	  </MonsterRequiredLetters>
+	  <MonsterAllLetters>
+		<string>X</string>
+		<string>ת</string>
+	  </MonsterAllLetters>
+	  <Stones>
+        <string>בַּ</string>
+        <string>קַ</string>
+        <string>ר</string>
+      </Stones>
+    </Segment>
+	<Segment spawnIds="" SegmentTime="11">
+      <!-- Puzzle Four -->
+	  <MonsterRequiredLetters>
+		<string>קַ</string>
+	  </MonsterRequiredLetters>
+	  <MonsterAllLetters>
+		<string>X</string>
+		<string>ר</string>
+	  </MonsterAllLetters>
+	  <Stones>
+        <string spawnId="90">קַ</string>
+        <string spawnId="55">בַּ</string>
+        <string spawnId="96">מָ</string>
+      </Stones>
+    </Segment>
+	<Segment spawnIds="61,59,93,94" SegmentTime="11">
+      <!-- Puzzle Five -->
+	  <MonsterRequiredLetters>
+		<string>מָ</string>
+	  </MonsterRequiredLetters>
+	  <MonsterAllLetters>
+		<string>תָ</string>
+		<string>X</string>
+		<string>ר</string>
+	  </MonsterAllLetters>
+	  <Stones>
+        <string>מָ</string>
+        <string>בַּ</string>
+        <string>ת</string>
+		<string bonusScore="150">BonusLetter</string>
+      </Stones>
+    </Segment>
+  </Segments>
+</XMLLevel>

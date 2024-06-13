@@ -1,0 +1,16 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_PrefabParentObject: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b835939c0e838634992b0a12c9a2a4bc, type: 3}
+  m_Name: MG_Couple_2_7
+  m_EditorClassIdentifier: 
+  image1: {fileID: 21300000, guid: 2ad7d342db701a943b767339ee891d6c, type: 3}
+  image2: {fileID: 21300000, guid: b6260727ede9fb54c91c1af5deb64367, type: 3}
+  matchClip: {fileID: 8300000, guid: 4d75dadd209fc6441a9f03d3f1092bb5, type: 3}

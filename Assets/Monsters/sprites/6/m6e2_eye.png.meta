@@ -1,0 +1,1028 @@
+fileFormatVersion: 2
+guid: 10e54cc20deb04597b1a7c5e4f1549ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: m6e2_eye_0
+  - first:
+      213: 21300002
+    second: m6e2_eye_1
+  - first:
+      213: 21300004
+    second: m6e2_eye_2
+  - first:
+      213: 21300006
+    second: m6e2_eye_3
+  - first:
+      213: 21300008
+    second: m6e2_eye_4
+  - first:
+      213: 21300010
+    second: m6e2_eye_5
+  - first:
+      213: 21300012
+    second: m6e2_eye_6
+  - first:
+      213: 21300014
+    second: m6e2_eye_base
+  - first:
+      213: 21300016
+    second: m6e2_eye_base_sad
+  - first:
+      213: 21300018
+    second: m6e2_eye_pupil
+  - first:
+      213: 21300020
+    second: m6e2_eye_10
+  - first:
+      213: 21300022
+    second: m6e2_eye_11
+  - first:
+      213: 21300024
+    second: m6e2_eye_12
+  - first:
+      213: 21300026
+    second: m6e2_eye_13
+  - first:
+      213: 21300028
+    second: m6e2_eye_14
+  - first:
+      213: 21300030
+    second: m6e2_eye_15
+  - first:
+      213: 21300032
+    second: m6e2_eye_16
+  - first:
+      213: 21300034
+    second: m6e2_eye_17
+  - first:
+      213: 21300036
+    second: m6e2_eye_18
+  - first:
+      213: 21300038
+    second: m6e2_eye_19
+  - first:
+      213: 21300040
+    second: m6e2_eye_20
+  - first:
+      213: 21300042
+    second: m6e2_eye_21
+  - first:
+      213: 21300044
+    second: m6e2_eye_22
+  - first:
+      213: 21300046
+    second: m6e2_eye_23
+  - first:
+      213: 21300048
+    second: m6e2_eye_24
+  - first:
+      213: 21300050
+    second: m6e2_eye_25
+  - first:
+      213: 21300052
+    second: m6e2_eye_26
+  - first:
+      213: 21300054
+    second: m6e2_eye_27
+  - first:
+      213: 21300056
+    second: m6e2_eye_28
+  - first:
+      213: 21300058
+    second: m6e2_eye_29
+  - first:
+      213: 21300060
+    second: m6e2_eye_30
+  - first:
+      213: 21300062
+    second: m6e2_eye_31
+  - first:
+      213: 21300064
+    second: m6e2_eye_32
+  - first:
+      213: 21300066
+    second: m6e2_eye_33
+  - first:
+      213: 21300068
+    second: m6e2_eye_34
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 1
+  swizzle: 50462976
+  cookieLightType: 1
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: iPhone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: m6e2_eye_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 412
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23a3cc66d864b794d8c0d3d7802a7f75
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_1
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 412
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc4ce5c7f50c8374fb618b7de68992f3
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_2
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 412
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a13531fb2fc4268459ea6bac173b7002
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_3
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 412
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc7414a5e85b5134c827fe96dea4a33d
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_4
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 412
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55d8535bd6cc4e648ac1dfd85123efa1
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_5
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 412
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc52883c72166fb4abc7cf6a80f578fe
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_6
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 412
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 580f65ddf78bc72458f1cd6b466d2071
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_base
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 312
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e8e901341c9210149b71871d7ac5578c
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_base_sad
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 312
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55da88cad286ebc4f928c525e2b15b13
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_pupil
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 312
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c59484db090377d49baf7c0e9ebc1a55
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_10
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 312
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a929d53832f36746933f39734a88336
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_11
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 312
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: daf80f523f9951d4495994f5d9827128
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_12
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 312
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c276b4e688fd8524b8583a7331290fd2
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_13
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 312
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d96e40f2dfb3e814894b8d3f4031898c
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 212
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af5679beb04575746a6186763d66ec68
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_15
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 212
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38088cc9ca94a3b44b17db39f72ea4de
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_16
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 212
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 421316db4ee38b7439ff7f1c1065dfbe
+      internalID: 21300032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_17
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 212
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb632e610fb95fd4da10c1a8bc41f7b6
+      internalID: 21300034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_18
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 212
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 83cc262f7a703dc44aa9c6cb98267768
+      internalID: 21300036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_19
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 212
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0242c87bf0cc024b89342b57af00c3f
+      internalID: 21300038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_20
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 212
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e2b784e8c7c8354e9ca5a85e47003b0
+      internalID: 21300040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 112
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd2eef09d9ccd204b8acaae8149664bc
+      internalID: 21300042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_22
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 112
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 771d0e60c20be2f45bfa32cfc27add37
+      internalID: 21300044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_23
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 112
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1714853995636114b80b3fe8acca3f35
+      internalID: 21300046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_24
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 112
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f946e376296fd14ba77927d95092890
+      internalID: 21300048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_25
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 112
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0d1ec3539f698743a4ff4b8afa9a563
+      internalID: 21300050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_26
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 112
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c5ad53061bbf4a45acd5076443d35c5
+      internalID: 21300052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_27
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 112
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9398a48f0a8263a449da92a814d2455f
+      internalID: 21300054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 12
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 105f4f6b89782294f9f501954e946d0b
+      internalID: 21300056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_29
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 12
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 71422e7217d4bdd48a6f9ee1c480140f
+      internalID: 21300058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_30
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 12
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93492184b7818fa41a0299dabc672d40
+      internalID: 21300060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_31
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 12
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 389cb221171113a41924a3c06e1d7653
+      internalID: 21300062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_32
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 12
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c2106ba2623f7040a61327cd8de1abe
+      internalID: 21300064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_33
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 12
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2435129a5732514ea560b09782299e9
+      internalID: 21300066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: m6e2_eye_34
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 12
+        width: 70
+        height: 100
+      alignment: 9
+      pivot: {x: 0.5, y: 0.75}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57a173c2fd0d9fd48887c8ae5eda7946
+      internalID: 21300068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      m6e2_eye_0: 21300000
+      m6e2_eye_1: 21300002
+      m6e2_eye_10: 21300020
+      m6e2_eye_11: 21300022
+      m6e2_eye_12: 21300024
+      m6e2_eye_13: 21300026
+      m6e2_eye_14: 21300028
+      m6e2_eye_15: 21300030
+      m6e2_eye_16: 21300032
+      m6e2_eye_17: 21300034
+      m6e2_eye_18: 21300036
+      m6e2_eye_19: 21300038
+      m6e2_eye_2: 21300004
+      m6e2_eye_20: 21300040
+      m6e2_eye_21: 21300042
+      m6e2_eye_22: 21300044
+      m6e2_eye_23: 21300046
+      m6e2_eye_24: 21300048
+      m6e2_eye_25: 21300050
+      m6e2_eye_26: 21300052
+      m6e2_eye_27: 21300054
+      m6e2_eye_28: 21300056
+      m6e2_eye_29: 21300058
+      m6e2_eye_3: 21300006
+      m6e2_eye_30: 21300060
+      m6e2_eye_31: 21300062
+      m6e2_eye_32: 21300064
+      m6e2_eye_33: 21300066
+      m6e2_eye_34: 21300068
+      m6e2_eye_4: 21300008
+      m6e2_eye_5: 21300010
+      m6e2_eye_6: 21300012
+      m6e2_eye_base: 21300014
+      m6e2_eye_base_sad: 21300016
+      m6e2_eye_pupil: 21300018
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
