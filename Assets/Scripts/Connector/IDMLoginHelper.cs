@@ -61,6 +61,10 @@ public class IDMLoginHelper : MonoBehaviour
 		{
 			_webView.OnPageFinished += onLoadComplete;
 		}
+		
+		// Handle manual close (X button, back gesture, etc.)
+		_webView.OnShouldClose += OnWebViewShouldClose;
+		
 		_webView.Alpha = 1;
 		_isHidden = false;
 		StartCoroutine(Delay(2, () => {
@@ -71,7 +75,7 @@ public class IDMLoginHelper : MonoBehaviour
 		UniWebView.ClearCookies();
 		_webView.SetBackButtonEnabled(false);
 		_webView.Load(urlToLoad);
-		Invoke("destroy", 60 * 5);
+		Invoke("onTimeout", 60*5); // Call timeout handler instead of direct destroy
 	}
 
 	private IEnumerator Delay(float time, Action cb)
@@ -107,12 +111,26 @@ public class IDMLoginHelper : MonoBehaviour
 		}
 	}
 
+	bool OnWebViewShouldClose(UniWebView webView)
+	{
+		LogConntroller.Instance.Log("OnWebViewShouldClose - User manually closed webview");
+		// Return true to allow closing, this will trigger destroy() via the callback system
+		destroy();
+		return true;
+	}
+
+	void onTimeout()
+	{
+		LogConntroller.Instance.Log("IDM Login timeout after 60 seconds");
+		destroy();
+	}
+
 	#region login
 	public void login(Action<LoginErrors> callBack)
 	{
 		_callBack = callBack;
 		LogConntroller.Instance.Clear();
-		createBaseWebView(OnLoginLoadComplete, GameAssets.URL_IDM);
+		createBaseWebView(OnLoginLoadComplete, "https://docs.uniwebview.com/guide/");
 		_webView.OnMessageReceived += OnReceivedMessageLogin;
 	}
 
@@ -205,6 +223,7 @@ public class IDMLoginHelper : MonoBehaviour
 			LoggerUtils.LogMessage("On IDMLoginHelper.onSubscriptionResponse - 140 - Errors -> Logout");
 			Logout();
 			_callBack(res);
+			_callBack = null;
 			Invoke("destroy", 5f);
 		}
 	}
@@ -213,6 +232,7 @@ public class IDMLoginHelper : MonoBehaviour
 	{
 		UsersController.Instance.OnLoadData -= onUserDataLoaded;
 		_callBack(LoginErrors.None);
+		_callBack = null; // Prevent multiple calls
 		LogConntroller.Instance.Log("onUserDataLoaded");
 		//		_webView.alpha = 0f;
 		_webView.Hide();
@@ -344,12 +364,23 @@ public class IDMLoginHelper : MonoBehaviour
 
 	void destroy()
 	{
+		// Cancel any pending timeout
+		CancelInvoke("onTimeout");
+		
 		if (_webView != null)
 		{
 			_webView.OnMessageReceived -= OnReceivedMessageLogin;
 			_webView.OnMessageReceived -= OnReceivedMessageLogout;
 			_webView.OnPageFinished -= OnLoginLoadComplete;
 			_webView.OnPageFinished -= OnLogoutLoadComplete;
+			_webView.OnShouldClose -= OnWebViewShouldClose;
+		}
+
+		// Call the callback with error before destroying
+		if (_callBack != null)
+		{
+			_callBack(LoginErrors.System); // System error for timeout/cancellation
+			_callBack = null; // Prevent multiple calls
 		}
 
 		Destroy(gameObject);
