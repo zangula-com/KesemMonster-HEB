@@ -56,5 +56,5 @@
         "temp/": true,
         "Temp/": true
     },
-    "dotnet.defaultSolution": "MOK-Main-33.sln"
+    "dotnet.defaultSolution": "KesemMonster-HEB.sln"
 }
