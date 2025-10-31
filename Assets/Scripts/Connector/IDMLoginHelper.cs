@@ -130,7 +130,7 @@ public class IDMLoginHelper : MonoBehaviour
 	{
 		_callBack = callBack;
 		LogConntroller.Instance.Clear();
-		createBaseWebView(OnLoginLoadComplete, "https://docs.uniwebview.com/guide/");
+		createBaseWebView(OnLoginLoadComplete, GameAssets.URL_IDM);
 		_webView.OnMessageReceived += OnReceivedMessageLogin;
 	}
 
